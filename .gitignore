@@ -1,0 +1,58 @@
+# Ignore everything by default
+*
+
+# But track these specific files and directories
+!salb3pm_maxsat.py
+!data/
+!data/**
+!task_power/
+!task_power/**
+!tt-open-wbo-inc-Glucose4_1_static
+!runlim
+
+# Keep the .gitignore file itself
+!.gitignore
+
+# Common patterns to ignore (even if they match the above)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# WCNF files (solver outputs)
+*.wcnf
